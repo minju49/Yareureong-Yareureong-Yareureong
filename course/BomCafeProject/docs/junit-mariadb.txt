@@ -1,0 +1,48 @@
+[1/3] 봄카페 전용 MariaDB 준비 중
+Creating my.ini file
+Creation of the database was successful
+[2/3] Spring Boot 시작 중
+[3/3] JUnit 실서버 시험 (별도 MariaDB)
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  └─ BomCafeTest ✔
+│     ├─ T01_guestMenu() ✔
+│     ├─ T02_protectedEndpoints() ✔
+│     ├─ T03_blankCredentials() ✔
+│     ├─ T04_wrongPassword() ✔
+│     ├─ T05_login() ✔
+│     ├─ T06_priceBounds() ✔
+│     ├─ T07_unknownMenu() ✔
+│     ├─ T08_quoteOnly() ✔
+│     ├─ T09_invalidOptions() ✔
+│     ├─ T10_wrongTotal() ✔
+│     ├─ T11_storeOrder() ✔
+│     ├─ T12_repeatAndConflict() ✔
+│     ├─ T13_changePrice() ✔
+│     ├─ T14_revisionConflict() ✔
+│     ├─ T15_recheckCart() ✔
+│     ├─ T16_soldOut() ✔
+│     ├─ T17_historicalPrice() ✔
+│     ├─ T18_resumeAndWhip() ✔
+│     ├─ T19_doubleClick() ✔
+│     └─ T20_logout() ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 983 ms
+[         4 containers found      ]
+[         0 containers skipped    ]
+[         4 containers started    ]
+[         0 containers aborted    ]
+[         4 containers successful ]
+[         0 containers failed     ]
+[        20 tests found           ]
+[         0 tests skipped         ]
+[        20 tests started         ]
+[         0 tests aborted         ]
+[        20 tests successful      ]
+[         0 tests failed          ]
+
