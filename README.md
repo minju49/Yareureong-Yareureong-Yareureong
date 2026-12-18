@@ -59,6 +59,8 @@ java -jar target/bomcafe.jar
 
 ## 설계와 구현
 
+[StarUML 통합본 다운로드](https://github.com/minju49/Yareureong-Yareureong-Yareureong/raw/refs/heads/course/bomcafe-admin/course/BomCafe.mdj)　·　[분석·설계 ZIP 다운로드](https://github.com/minju49/Yareureong-Yareureong-Yareureong/raw/refs/heads/course/bomcafe-admin/course/봄카페_UML파일.zip)　·　[비기능 검증 6항목](course/BomCafeProject/docs/diagrams/D14.png)
+
 ![손님 및 관리자 화면, Spring Boot, MariaDB 구성](course/BomCafeProject/docs/diagrams/architecture.png)
 
 | 기능 | 설계 | 소스 | 확인한 동작 |

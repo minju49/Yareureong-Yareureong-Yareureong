@@ -450,7 +450,8 @@
           "_parent": {
             "$ref": "LDpCSddwcAWGSdvYItw="
           },
-          "name": "UC-01  관리자 로그인"
+          "name": "UC-01  관리자 로그인",
+          "documentation": "관리자는 아이디와 비밀번호를 입력한다. 인증 성공 시 서버가 새 세션을 발급한다. 실패하면 관리 기능에 접근할 수 없다.\nFR-01 · A02 · D05 · T02~T05"
         },
         {
           "_type": "UMLUseCase",
@@ -458,7 +459,8 @@
           "_parent": {
             "$ref": "LDpCSddwcAWGSdvYItw="
           },
-          "name": "UC-02  가격 및 품절 관리"
+          "name": "UC-02  가격 및 품절 관리",
+          "documentation": "관리자는 현재 수정 차수와 함께 가격, 품절 여부를 보낸다. 다른 창에서 먼저 저장했으면 덮어쓰기를 거절한다.\nFR-02~04 · A03 · D06 · T06, T07, T13~T16, T18"
         },
         {
           "_type": "UMLUseCase",
@@ -466,7 +468,8 @@
           "_parent": {
             "$ref": "LDpCSddwcAWGSdvYItw="
           },
-          "name": "UC-04  주문 내역 조회"
+          "name": "UC-04  주문 내역 조회",
+          "documentation": "관리자는 최근 100건의 목록이나 주문번호로 주문을 찾는다. 당시 단가와 수량으로 품목 금액을 표시한다.\nFR-08 · A05 · D08 · T02, T17"
         },
         {
           "_type": "UMLUseCase",
@@ -474,7 +477,8 @@
           "_parent": {
             "$ref": "LDpCSddwcAWGSdvYItw="
           },
-          "name": "UC-05  로그아웃"
+          "name": "UC-05  로그아웃",
+          "documentation": "관리자가 로그아웃하면 서버가 세션을 폐기한다. 저장된 주문은 남는다.\nFR-09 · A08 · D09 · T20"
         },
         {
           "_type": "UMLUseCase",
@@ -482,7 +486,8 @@
           "_parent": {
             "$ref": "LDpCSddwcAWGSdvYItw="
           },
-          "name": "UC-03  주문 접수"
+          "name": "UC-03  주문 접수",
+          "documentation": "손님이 장바구니의 금액을 확인한 뒤 주문을 접수한다.\n기본 흐름 · A04 / D07\n1. 매장 또는 포장을 선택한다.\n2. 메뉴, 옵션과 수량을 담는다.\n3. 주문 확인을 눌러 서버가 계산한 견적을 확인한다.\n4. 주문을 확정하면 서버가 판매 조건과 금액을 다시 확인해 품목과 주문을 저장한다.\n5. 화면에 발급된 주문번호와 최종 주문 금액을 표시한다.\nA1. 확정 전에 확인 창을 닫고 장바구니를 수정한다.\nA2. 요청 번호와 내용이 모두 같으면 저장된 주문번호와 합계를 반환한다. (A07, D10)\nE1. 판매 조건이나 금액이 바뀌었으면 저장을 중단한다. (D12)\nE2. 이미 사용한 번호로 다른 주문을 보내면 409를 반환한다. (D11)\nFR-02, FR-04~07 · T07~T12, T15~T19"
         },
         {
           "_type": "UMLCollaboration",
@@ -795,7 +800,8 @@
                       "fontColor": "#281D15",
                       "showShadow": false
                     }
-                  ]
+                  ],
+                  "documentation": "UC-01 정상 로그인. 인증 실패 시 관리 화면을 열지 않는다."
                 }
               ],
               "participants": [
@@ -911,7 +917,7 @@
                   "_parent": {
                     "$ref": "sdCuK8gU4jx9UAXNJ34="
                   },
-                  "name": "성공 또는 오류 안내",
+                  "name": "인증 성공",
                   "source": {
                     "$ref": "GCCSDZ+Co2sbEis5gB0="
                   },
@@ -935,7 +941,8 @@
                   },
                   "messageSort": "reply"
                 }
-              ]
+              ],
+              "documentation": "UC-01 정상 로그인. 인증 실패 시 관리 화면을 열지 않는다."
             }
           ],
           "attributes": [
@@ -1657,7 +1664,7 @@
                       "left": 25,
                       "top": 26,
                       "width": 184,
-                      "height": 706,
+                      "height": 762,
                       "font": "Malgun Gothic;14;0",
                       "fillColor": "#F8F1E4",
                       "showShadow": false,
@@ -1676,7 +1683,7 @@
                           "left": 117,
                           "top": 72,
                           "width": 1,
-                          "height": 666
+                          "height": 722
                         }
                       ],
                       "linePart": {
@@ -1695,7 +1702,7 @@
                       "left": 251,
                       "top": 26,
                       "width": 184,
-                      "height": 706,
+                      "height": 762,
                       "font": "Malgun Gothic;14;0",
                       "fillColor": "#F8F1E4",
                       "showShadow": false,
@@ -1714,7 +1721,7 @@
                           "left": 343,
                           "top": 72,
                           "width": 1,
-                          "height": 666
+                          "height": 722
                         }
                       ],
                       "linePart": {
@@ -1733,7 +1740,7 @@
                       "left": 477,
                       "top": 26,
                       "width": 184,
-                      "height": 706,
+                      "height": 762,
                       "font": "Malgun Gothic;14;0",
                       "fillColor": "#F8F1E4",
                       "showShadow": false,
@@ -1752,7 +1759,7 @@
                           "left": 569,
                           "top": 72,
                           "width": 1,
-                          "height": 666
+                          "height": 722
                         }
                       ],
                       "linePart": {
@@ -1771,7 +1778,7 @@
                       "left": 703,
                       "top": 26,
                       "width": 184,
-                      "height": 706,
+                      "height": 762,
                       "font": "Malgun Gothic;14;0",
                       "fillColor": "#F8F1E4",
                       "showShadow": false,
@@ -1790,7 +1797,7 @@
                           "left": 795,
                           "top": 72,
                           "width": 1,
-                          "height": 666
+                          "height": 722
                         }
                       ],
                       "linePart": {
@@ -1809,7 +1816,7 @@
                       "left": 929,
                       "top": 26,
                       "width": 184,
-                      "height": 706,
+                      "height": 762,
                       "font": "Malgun Gothic;14;0",
                       "fillColor": "#F8F1E4",
                       "showShadow": false,
@@ -1828,7 +1835,7 @@
                           "left": 1021,
                           "top": 72,
                           "width": 1,
-                          "height": 666
+                          "height": 722
                         }
                       ],
                       "linePart": {
@@ -2065,19 +2072,42 @@
                         "$ref": "Px1IZD7OhNGkLkqMl/Q="
                       },
                       "head": {
-                        "$ref": "6uqNl8+wYuuD6N9YqpI="
+                        "$ref": "c1mg7FrL4syNEuK45NU="
                       },
                       "tail": {
                         "$ref": "7a0Mad1Heez41CzSc78="
                       },
-                      "points": "569:680;117:680",
+                      "points": "569:680;343:680",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "UG/zh662H9g8HBIUjU4=",
+                      "_parent": {
+                        "$ref": "wkyPevTsM92xZ2DW81M="
+                      },
+                      "model": {
+                        "$ref": "TR2hfKS5ttH/FB3K4+U="
+                      },
+                      "head": {
+                        "$ref": "6uqNl8+wYuuD6N9YqpI="
+                      },
+                      "tail": {
+                        "$ref": "c1mg7FrL4syNEuK45NU="
+                      },
+                      "points": "343:736;117:736",
                       "lineStyle": 1,
                       "font": "Malgun Gothic;13;0",
                       "lineColor": "#624932",
                       "fontColor": "#281D15",
                       "showShadow": false
                     }
-                  ]
+                  ],
+                  "documentation": "UC-03 기본 흐름 · 최초 주문의 접수. 같은 요청의 재전송은 A07에서 다룬다."
                 }
               ],
               "participants": [
@@ -2234,7 +2264,7 @@
                   "_parent": {
                     "$ref": "OvoXy9namtWuA9kDLoE="
                   },
-                  "name": "확정 금액 전달",
+                  "name": "요청 번호와 주문 전달",
                   "source": {
                     "$ref": "/5a8RMLvfARYiioCCFY="
                   },
@@ -2294,16 +2324,32 @@
                   "_parent": {
                     "$ref": "OvoXy9namtWuA9kDLoE="
                   },
-                  "name": "주문번호 안내",
+                  "name": "주문번호와 합계 반환",
                   "source": {
                     "$ref": "CLASu4SXSFxCQayyzAY="
+                  },
+                  "target": {
+                    "$ref": "/5a8RMLvfARYiioCCFY="
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "TR2hfKS5ttH/FB3K4+U=",
+                  "_parent": {
+                    "$ref": "OvoXy9namtWuA9kDLoE="
+                  },
+                  "name": "주문번호와 최종 금액 표시",
+                  "source": {
+                    "$ref": "/5a8RMLvfARYiioCCFY="
                   },
                   "target": {
                     "$ref": "g8Zdr+RuGXvmqXIQ75k="
                   },
                   "messageSort": "reply"
                 }
-              ]
+              ],
+              "documentation": "UC-03 기본 흐름 · 최초 주문의 접수. 같은 요청의 재전송은 A07에서 다룬다."
             }
           ],
           "attributes": [
@@ -3724,6 +3770,996 @@
               },
               "name": "소계 계산",
               "visibility": "public"
+            }
+          ]
+        },
+        {
+          "_type": "UMLCollaboration",
+          "_id": "8A5ZbBjCq/mcWkpH6lM=",
+          "_parent": {
+            "$ref": "LDpCSddwcAWGSdvYItw="
+          },
+          "name": "A07 같은 주문 재전송 참여자",
+          "ownedElements": [
+            {
+              "_type": "UMLInteraction",
+              "_id": "kMNLhZy2gUOwbJPG0Dc=",
+              "_parent": {
+                "$ref": "8A5ZbBjCq/mcWkpH6lM="
+              },
+              "name": "A07 같은 주문 재전송 상호작용",
+              "ownedElements": [
+                {
+                  "_type": "UMLSequenceDiagram",
+                  "_id": "kSi9suMTB60fLPWiKfg=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "A07 같은 주문 재전송",
+                  "defaultDiagram": false,
+                  "showActivation": false,
+                  "showSequenceNumber": true,
+                  "ownedViews": [
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "yo1+/RXQZ6Ii4mMN42o=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "RmWt3xXSHgHWiCk6fbQ="
+                      },
+                      "left": 25,
+                      "top": 26,
+                      "width": 184,
+                      "height": 426,
+                      "font": "Malgun Gothic;14;0",
+                      "fillColor": "#F8F1E4",
+                      "showShadow": false,
+                      "lineColor": "#574632",
+                      "fontColor": "#261D17",
+                      "subViews": [
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "UQX3zNs7q/bSt7ryxps=",
+                          "_parent": {
+                            "$ref": "yo1+/RXQZ6Ii4mMN42o="
+                          },
+                          "model": {
+                            "$ref": "RmWt3xXSHgHWiCk6fbQ="
+                          },
+                          "left": 117,
+                          "top": 72,
+                          "width": 1,
+                          "height": 386
+                        }
+                      ],
+                      "linePart": {
+                        "$ref": "UQX3zNs7q/bSt7ryxps="
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "rF0oYYtK6AwW4/8Oej4=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "Tne0J0KQTiyQbEeO7fs="
+                      },
+                      "left": 271,
+                      "top": 26,
+                      "width": 184,
+                      "height": 426,
+                      "font": "Malgun Gothic;14;0",
+                      "fillColor": "#F8F1E4",
+                      "showShadow": false,
+                      "lineColor": "#574632",
+                      "fontColor": "#261D17",
+                      "subViews": [
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "d+X7AKybUE1NEaSbShU=",
+                          "_parent": {
+                            "$ref": "rF0oYYtK6AwW4/8Oej4="
+                          },
+                          "model": {
+                            "$ref": "Tne0J0KQTiyQbEeO7fs="
+                          },
+                          "left": 363,
+                          "top": 72,
+                          "width": 1,
+                          "height": 386
+                        }
+                      ],
+                      "linePart": {
+                        "$ref": "d+X7AKybUE1NEaSbShU="
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "kkwN9oIxtlXC+0sKhbA=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "kocgtQi+R7OvTin4QWk="
+                      },
+                      "left": 517,
+                      "top": 26,
+                      "width": 184,
+                      "height": 426,
+                      "font": "Malgun Gothic;14;0",
+                      "fillColor": "#F8F1E4",
+                      "showShadow": false,
+                      "lineColor": "#574632",
+                      "fontColor": "#261D17",
+                      "subViews": [
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "fThLdpsdHsYWYSfGeaY=",
+                          "_parent": {
+                            "$ref": "kkwN9oIxtlXC+0sKhbA="
+                          },
+                          "model": {
+                            "$ref": "kocgtQi+R7OvTin4QWk="
+                          },
+                          "left": 609,
+                          "top": 72,
+                          "width": 1,
+                          "height": 386
+                        }
+                      ],
+                      "linePart": {
+                        "$ref": "fThLdpsdHsYWYSfGeaY="
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "ngdvitYzb3uDaTr/7uw=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "2nBgZRwSucJcDXQ8Ndg="
+                      },
+                      "left": 763,
+                      "top": 26,
+                      "width": 184,
+                      "height": 426,
+                      "font": "Malgun Gothic;14;0",
+                      "fillColor": "#F8F1E4",
+                      "showShadow": false,
+                      "lineColor": "#574632",
+                      "fontColor": "#261D17",
+                      "subViews": [
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "wHjsxcEcaXX43R1MSy0=",
+                          "_parent": {
+                            "$ref": "ngdvitYzb3uDaTr/7uw="
+                          },
+                          "model": {
+                            "$ref": "2nBgZRwSucJcDXQ8Ndg="
+                          },
+                          "left": 855,
+                          "top": 72,
+                          "width": 1,
+                          "height": 386
+                        }
+                      ],
+                      "linePart": {
+                        "$ref": "wHjsxcEcaXX43R1MSy0="
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "/bpR+gT5lQkBBO4Fc0M=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "vKyBGTtOg0wVQ1EEcgA="
+                      },
+                      "head": {
+                        "$ref": "d+X7AKybUE1NEaSbShU="
+                      },
+                      "tail": {
+                        "$ref": "UQX3zNs7q/bSt7ryxps="
+                      },
+                      "points": "117:120;363:120",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "0HS/sG1Y2Yu0XpoI3mw=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "B+7HO9VuUNZMPuP2yF8="
+                      },
+                      "head": {
+                        "$ref": "fThLdpsdHsYWYSfGeaY="
+                      },
+                      "tail": {
+                        "$ref": "d+X7AKybUE1NEaSbShU="
+                      },
+                      "points": "363:176;609:176",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "vSDf7d+4NFR8/Jmf6I0=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "mNxXV4/K14L77PqDMVM="
+                      },
+                      "head": {
+                        "$ref": "wHjsxcEcaXX43R1MSy0="
+                      },
+                      "tail": {
+                        "$ref": "fThLdpsdHsYWYSfGeaY="
+                      },
+                      "points": "609:232;855:232",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "/p5O7hv2EzuQTqmZnVs=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "9T4GierVbs5PbTWDnBA="
+                      },
+                      "head": {
+                        "$ref": "fThLdpsdHsYWYSfGeaY="
+                      },
+                      "tail": {
+                        "$ref": "wHjsxcEcaXX43R1MSy0="
+                      },
+                      "points": "855:288;609:288",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "7bYoCrKiWfJgdHawNWs=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "pH2uwOPbH0898Q6nEmw="
+                      },
+                      "head": {
+                        "$ref": "d+X7AKybUE1NEaSbShU="
+                      },
+                      "tail": {
+                        "$ref": "fThLdpsdHsYWYSfGeaY="
+                      },
+                      "points": "609:344;363:344",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "fBupIoidSkhZe+gHGO4=",
+                      "_parent": {
+                        "$ref": "kSi9suMTB60fLPWiKfg="
+                      },
+                      "model": {
+                        "$ref": "pr4+WSjkZdHWhXmF52I="
+                      },
+                      "head": {
+                        "$ref": "UQX3zNs7q/bSt7ryxps="
+                      },
+                      "tail": {
+                        "$ref": "d+X7AKybUE1NEaSbShU="
+                      },
+                      "points": "363:400;117:400",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    }
+                  ],
+                  "documentation": "UC-03 대체 흐름 A2 · 최초 요청이 이미 저장됐으며 응답을 받지 못해 같은 요청을 다시 전송한 경우다. 추가 저장은 없다. T12, T19 참조."
+                }
+              ],
+              "participants": [
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "RmWt3xXSHgHWiCk6fbQ=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "손님",
+                  "represent": {
+                    "$ref": "xZwlao/MlgqdorFUX+U="
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "Tne0J0KQTiyQbEeO7fs=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "키오스크",
+                  "represent": {
+                    "$ref": "sp454ZrQBaHd5bHl1rM="
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "kocgtQi+R7OvTin4QWk=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "주문 처리",
+                  "represent": {
+                    "$ref": "3oNfPOgAg47NmRx34xk="
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "2nBgZRwSucJcDXQ8Ndg=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "접수 내역",
+                  "represent": {
+                    "$ref": "vgiLraO1Ume1mFdblXA="
+                  }
+                }
+              ],
+              "messages": [
+                {
+                  "_type": "UMLMessage",
+                  "_id": "vKyBGTtOg0wVQ1EEcgA=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "같은 주문 다시 시도",
+                  "source": {
+                    "$ref": "RmWt3xXSHgHWiCk6fbQ="
+                  },
+                  "target": {
+                    "$ref": "Tne0J0KQTiyQbEeO7fs="
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "B+7HO9VuUNZMPuP2yF8=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "같은 번호와 내용 전달",
+                  "source": {
+                    "$ref": "Tne0J0KQTiyQbEeO7fs="
+                  },
+                  "target": {
+                    "$ref": "kocgtQi+R7OvTin4QWk="
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "mNxXV4/K14L77PqDMVM=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "요청 번호로 조회",
+                  "source": {
+                    "$ref": "kocgtQi+R7OvTin4QWk="
+                  },
+                  "target": {
+                    "$ref": "2nBgZRwSucJcDXQ8Ndg="
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "9T4GierVbs5PbTWDnBA=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "저장된 주문과 합계",
+                  "source": {
+                    "$ref": "2nBgZRwSucJcDXQ8Ndg="
+                  },
+                  "target": {
+                    "$ref": "kocgtQi+R7OvTin4QWk="
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "pH2uwOPbH0898Q6nEmw=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "기존 주문번호와 합계",
+                  "source": {
+                    "$ref": "kocgtQi+R7OvTin4QWk="
+                  },
+                  "target": {
+                    "$ref": "Tne0J0KQTiyQbEeO7fs="
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "pr4+WSjkZdHWhXmF52I=",
+                  "_parent": {
+                    "$ref": "kMNLhZy2gUOwbJPG0Dc="
+                  },
+                  "name": "기존 접수 결과 표시",
+                  "source": {
+                    "$ref": "Tne0J0KQTiyQbEeO7fs="
+                  },
+                  "target": {
+                    "$ref": "RmWt3xXSHgHWiCk6fbQ="
+                  },
+                  "messageSort": "reply"
+                }
+              ],
+              "documentation": "UC-03 대체 흐름 A2 · 최초 요청이 이미 저장됐으며 응답을 받지 못해 같은 요청을 다시 전송한 경우다. 추가 저장은 없다. T12, T19 참조."
+            }
+          ],
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "xZwlao/MlgqdorFUX+U=",
+              "_parent": {
+                "$ref": "8A5ZbBjCq/mcWkpH6lM="
+              },
+              "name": "손님",
+              "type": ""
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "sp454ZrQBaHd5bHl1rM=",
+              "_parent": {
+                "$ref": "8A5ZbBjCq/mcWkpH6lM="
+              },
+              "name": "키오스크",
+              "type": ""
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "3oNfPOgAg47NmRx34xk=",
+              "_parent": {
+                "$ref": "8A5ZbBjCq/mcWkpH6lM="
+              },
+              "name": "주문 처리",
+              "type": ""
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "vgiLraO1Ume1mFdblXA=",
+              "_parent": {
+                "$ref": "8A5ZbBjCq/mcWkpH6lM="
+              },
+              "name": "접수 내역",
+              "type": ""
+            }
+          ]
+        },
+        {
+          "_type": "UMLCollaboration",
+          "_id": "k/d9JZ53bmMhgs9ILuY=",
+          "_parent": {
+            "$ref": "LDpCSddwcAWGSdvYItw="
+          },
+          "name": "A08 로그아웃 분석 참여자",
+          "ownedElements": [
+            {
+              "_type": "UMLInteraction",
+              "_id": "c9GE5c3MVDCvNSycVdc=",
+              "_parent": {
+                "$ref": "k/d9JZ53bmMhgs9ILuY="
+              },
+              "name": "A08 로그아웃 분석 상호작용",
+              "ownedElements": [
+                {
+                  "_type": "UMLSequenceDiagram",
+                  "_id": "1ATPI10gK52EXCJOWpU=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "A08 로그아웃 분석",
+                  "defaultDiagram": false,
+                  "showActivation": false,
+                  "showSequenceNumber": true,
+                  "ownedViews": [
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "zMFBvx319kzk+Y7Zf4s=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "a01U2FvwKRLBiS8sdSA="
+                      },
+                      "left": 25,
+                      "top": 26,
+                      "width": 184,
+                      "height": 426,
+                      "font": "Malgun Gothic;14;0",
+                      "fillColor": "#F8F1E4",
+                      "showShadow": false,
+                      "lineColor": "#574632",
+                      "fontColor": "#261D17",
+                      "subViews": [
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "nUHELIci0T08ZEZgrQ4=",
+                          "_parent": {
+                            "$ref": "zMFBvx319kzk+Y7Zf4s="
+                          },
+                          "model": {
+                            "$ref": "a01U2FvwKRLBiS8sdSA="
+                          },
+                          "left": 117,
+                          "top": 72,
+                          "width": 1,
+                          "height": 386
+                        }
+                      ],
+                      "linePart": {
+                        "$ref": "nUHELIci0T08ZEZgrQ4="
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "PSiSvs924AR+baZOSn4=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "fSKZRGEyC6hj/Wxm4U8="
+                      },
+                      "left": 271,
+                      "top": 26,
+                      "width": 184,
+                      "height": 426,
+                      "font": "Malgun Gothic;14;0",
+                      "fillColor": "#F8F1E4",
+                      "showShadow": false,
+                      "lineColor": "#574632",
+                      "fontColor": "#261D17",
+                      "subViews": [
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "jAIY9VjyTntcBTyCYSQ=",
+                          "_parent": {
+                            "$ref": "PSiSvs924AR+baZOSn4="
+                          },
+                          "model": {
+                            "$ref": "fSKZRGEyC6hj/Wxm4U8="
+                          },
+                          "left": 363,
+                          "top": 72,
+                          "width": 1,
+                          "height": 386
+                        }
+                      ],
+                      "linePart": {
+                        "$ref": "jAIY9VjyTntcBTyCYSQ="
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "5pDHFcdmka8ltgoJU3k=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "uJnYY/vMTMPDmUwBHwk="
+                      },
+                      "left": 517,
+                      "top": 26,
+                      "width": 184,
+                      "height": 426,
+                      "font": "Malgun Gothic;14;0",
+                      "fillColor": "#F8F1E4",
+                      "showShadow": false,
+                      "lineColor": "#574632",
+                      "fontColor": "#261D17",
+                      "subViews": [
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "LXvG32+w0CezLgdd5AA=",
+                          "_parent": {
+                            "$ref": "5pDHFcdmka8ltgoJU3k="
+                          },
+                          "model": {
+                            "$ref": "uJnYY/vMTMPDmUwBHwk="
+                          },
+                          "left": 609,
+                          "top": 72,
+                          "width": 1,
+                          "height": 386
+                        }
+                      ],
+                      "linePart": {
+                        "$ref": "LXvG32+w0CezLgdd5AA="
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "kra6bXzZWuMRQOVQw6E=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "uBEDngWOsJN/duAXWwY="
+                      },
+                      "left": 763,
+                      "top": 26,
+                      "width": 184,
+                      "height": 426,
+                      "font": "Malgun Gothic;14;0",
+                      "fillColor": "#F8F1E4",
+                      "showShadow": false,
+                      "lineColor": "#574632",
+                      "fontColor": "#261D17",
+                      "subViews": [
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "MCIgzBGov/HNQfGh6Kk=",
+                          "_parent": {
+                            "$ref": "kra6bXzZWuMRQOVQw6E="
+                          },
+                          "model": {
+                            "$ref": "uBEDngWOsJN/duAXWwY="
+                          },
+                          "left": 855,
+                          "top": 72,
+                          "width": 1,
+                          "height": 386
+                        }
+                      ],
+                      "linePart": {
+                        "$ref": "MCIgzBGov/HNQfGh6Kk="
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "bqSRwGmq23JmbnuGi70=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "eT4C7InPG1qMTJg5iLM="
+                      },
+                      "head": {
+                        "$ref": "jAIY9VjyTntcBTyCYSQ="
+                      },
+                      "tail": {
+                        "$ref": "nUHELIci0T08ZEZgrQ4="
+                      },
+                      "points": "117:120;363:120",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "XMjOb6t4IofN1T/ZTE4=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "5gT+UPiSU61yBORKUJw="
+                      },
+                      "head": {
+                        "$ref": "LXvG32+w0CezLgdd5AA="
+                      },
+                      "tail": {
+                        "$ref": "jAIY9VjyTntcBTyCYSQ="
+                      },
+                      "points": "363:176;609:176",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "qJCG04jm2/FVGQzojEs=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "Ob2S9dQ+LoOfckhJ6DQ="
+                      },
+                      "head": {
+                        "$ref": "MCIgzBGov/HNQfGh6Kk="
+                      },
+                      "tail": {
+                        "$ref": "LXvG32+w0CezLgdd5AA="
+                      },
+                      "points": "609:232;855:232",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "bRCwn7oohIXd/8Ovg10=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "Rgk92JmxY4dXVOv2iX4="
+                      },
+                      "head": {
+                        "$ref": "LXvG32+w0CezLgdd5AA="
+                      },
+                      "tail": {
+                        "$ref": "MCIgzBGov/HNQfGh6Kk="
+                      },
+                      "points": "855:288;609:288",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "z7XZyyjYMT0ZBumnA8U=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "mpgiwzIt1DKnSVMQKFA="
+                      },
+                      "head": {
+                        "$ref": "jAIY9VjyTntcBTyCYSQ="
+                      },
+                      "tail": {
+                        "$ref": "LXvG32+w0CezLgdd5AA="
+                      },
+                      "points": "609:344;363:344",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "T6wqY1TcXmxgDVo8LAg=",
+                      "_parent": {
+                        "$ref": "1ATPI10gK52EXCJOWpU="
+                      },
+                      "model": {
+                        "$ref": "a9VzMdHeWuZfHLfTUrM="
+                      },
+                      "head": {
+                        "$ref": "nUHELIci0T08ZEZgrQ4="
+                      },
+                      "tail": {
+                        "$ref": "jAIY9VjyTntcBTyCYSQ="
+                      },
+                      "points": "363:400;117:400",
+                      "lineStyle": 1,
+                      "font": "Malgun Gothic;13;0",
+                      "lineColor": "#624932",
+                      "fontColor": "#281D15",
+                      "showShadow": false
+                    }
+                  ],
+                  "documentation": "UC-05 · 관리자 세션이 폐기된 뒤 기존 창에서 보낸 관리 요청은 거절된다. T20 참조."
+                }
+              ],
+              "participants": [
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "a01U2FvwKRLBiS8sdSA=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "관리자",
+                  "represent": {
+                    "$ref": "LWIrhXJdfLOGrAPIoQY="
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "fSKZRGEyC6hj/Wxm4U8=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "관리 화면",
+                  "represent": {
+                    "$ref": "mMjcoqtoLgB2TCEQ1fA="
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "uJnYY/vMTMPDmUwBHwk=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "인증 처리",
+                  "represent": {
+                    "$ref": "0I6q33U8lCoW0I/8XP0="
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "uBEDngWOsJN/duAXWwY=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "관리자 세션",
+                  "represent": {
+                    "$ref": "Y4AbQzZlGsv9lP3VLps="
+                  }
+                }
+              ],
+              "messages": [
+                {
+                  "_type": "UMLMessage",
+                  "_id": "eT4C7InPG1qMTJg5iLM=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "로그아웃 선택",
+                  "source": {
+                    "$ref": "a01U2FvwKRLBiS8sdSA="
+                  },
+                  "target": {
+                    "$ref": "fSKZRGEyC6hj/Wxm4U8="
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "5gT+UPiSU61yBORKUJw=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "로그아웃 요청",
+                  "source": {
+                    "$ref": "fSKZRGEyC6hj/Wxm4U8="
+                  },
+                  "target": {
+                    "$ref": "uJnYY/vMTMPDmUwBHwk="
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "Ob2S9dQ+LoOfckhJ6DQ=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "현재 세션 폐기",
+                  "source": {
+                    "$ref": "uJnYY/vMTMPDmUwBHwk="
+                  },
+                  "target": {
+                    "$ref": "uBEDngWOsJN/duAXWwY="
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "Rgk92JmxY4dXVOv2iX4=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "폐기 완료",
+                  "source": {
+                    "$ref": "uBEDngWOsJN/duAXWwY="
+                  },
+                  "target": {
+                    "$ref": "uJnYY/vMTMPDmUwBHwk="
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "mpgiwzIt1DKnSVMQKFA=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "로그아웃 성공",
+                  "source": {
+                    "$ref": "uJnYY/vMTMPDmUwBHwk="
+                  },
+                  "target": {
+                    "$ref": "fSKZRGEyC6hj/Wxm4U8="
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "a9VzMdHeWuZfHLfTUrM=",
+                  "_parent": {
+                    "$ref": "c9GE5c3MVDCvNSycVdc="
+                  },
+                  "name": "로그인 화면 표시",
+                  "source": {
+                    "$ref": "fSKZRGEyC6hj/Wxm4U8="
+                  },
+                  "target": {
+                    "$ref": "a01U2FvwKRLBiS8sdSA="
+                  },
+                  "messageSort": "reply"
+                }
+              ],
+              "documentation": "UC-05 · 관리자 세션이 폐기된 뒤 기존 창에서 보낸 관리 요청은 거절된다. T20 참조."
+            }
+          ],
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "LWIrhXJdfLOGrAPIoQY=",
+              "_parent": {
+                "$ref": "k/d9JZ53bmMhgs9ILuY="
+              },
+              "name": "관리자",
+              "type": ""
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "mMjcoqtoLgB2TCEQ1fA=",
+              "_parent": {
+                "$ref": "k/d9JZ53bmMhgs9ILuY="
+              },
+              "name": "관리 화면",
+              "type": ""
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "0I6q33U8lCoW0I/8XP0=",
+              "_parent": {
+                "$ref": "k/d9JZ53bmMhgs9ILuY="
+              },
+              "name": "인증 처리",
+              "type": ""
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "Y4AbQzZlGsv9lP3VLps=",
+              "_parent": {
+                "$ref": "k/d9JZ53bmMhgs9ILuY="
+              },
+              "name": "관리자 세션",
+              "type": ""
             }
           ]
         }
