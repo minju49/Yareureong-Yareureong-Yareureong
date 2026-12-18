@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>봄카페 | 매장 관리</title><link rel="stylesheet" href="style.css"></head>
+<body class="admin">
+<header><div class="bar"><a class="brand" href="/"><b>B</b>봄카페 <small>매장 관리</small></a>
+<div class="tools"><a href="/" class="tool" target="_blank" rel="noopener"><i data-icon="shop"></i>키오스크</a>
+<button id="logout" class="tool" hidden>로그아웃</button></div></div></header>
+<main id="login" class="login" hidden>
+<div class="photo"><span>봄카페</span></div>
+<form id="loginForm"><h1>관리자 로그인</h1>
+<label for="loginId">아이디</label><input required autocomplete="username" maxlength="40" id="loginId" placeholder="아이디를 입력하세요">
+<label for="password">비밀번호</label><input required type="password" maxlength="128" autocomplete="current-password" id="password" placeholder="비밀번호를 입력하세요">
+<p class="error" role="alert" id="loginError"></p><button class="primary big" type="submit" id="loginBtn">로그인</button></form>
+</main>
+<main id="workspace" class="workspace" hidden>
+<div class="head"><div class="adminNav"><button id="showMenus" class="active">메뉴 관리</button><button id="showOrders">주문 내역</button></div>
+<button id="reload" class="secondary"><i data-icon="refresh"></i>새로고침</button></div>
+<section id="management"><div class="filters">
+<div id="states" class="tabs"></div>
+<label class="search"><i data-icon="search"></i><input type="search" id="menuQuery" placeholder="메뉴 검색" aria-label="메뉴 검색"></label></div>
+<div class="tablebox"><table><thead><tr><th>메뉴명</th><th>분류</th><th>가격</th><th>판매 상태</th><th>관리</th></tr></thead><tbody id="menuRows"></tbody></table></div></section>
+<section id="history" hidden>
+<div class="filters"><p>최근 주문 100건까지 표시됩니다.</p>
+<form class="tools" id="orderQuery"><input id="orderNo" inputmode="numeric" pattern="[1-9][0-9]{0,17}" required placeholder="주문번호" aria-label="주문번호"><button class="primary">조회</button></form></div>
+<div class="tablebox"><table><thead><tr><th>주문번호</th><th>접수 시각</th><th>이용 방법</th><th>주문 금액</th><th>상세</th></tr></thead><tbody id="orderRows"></tbody></table></div>
+</section></main><dialog id="dialog"></dialog><div id="notice" role="status"></div>
+<script src="common.js"></script><script src="admin.js"></script></body></html>

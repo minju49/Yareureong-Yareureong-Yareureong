@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>봄카페 | 주문</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="bar"><a class="brand" href="/"><b>B</b>봄카페</a>
+<div class="tabs" id="service"><button data-mode="dine_in" class="on">매장에서</button><button data-mode="takeaway">포장</button></div>
+<a class="tool" href="/admin.html" target="_blank" rel="noopener"><i data-icon="shop"></i>매장 관리</a></div></header>
+<main class="shop"><section class="catalog">
+<div class="head"><h1>메뉴를 골라 주세요</h1>
+<label class="search"><i data-icon="search"></i><input type="search" placeholder="메뉴 검색" aria-label="메뉴 검색" id="search"></label></div>
+<nav id="categories" aria-label="종류"></nav>
+<div id="menuGrid" class="products"><p>메뉴를 불러오고 있어요.</p></div>
+</section>
+<aside class="basket" id="basket">
+<div class="head"><h2>장바구니 <span id="itemCount">0</span></h2><button class="plain" id="clear">비우기</button></div>
+<div id="cartItems"></div><div id="cartNotice" role="status"></div>
+<div class="bottom"><div class="sum"><b>결제 금액</b><strong id="total">0원</strong></div>
+<button id="review" class="primary big" disabled>주문 확인</button></div>
+</aside></main>
+<a href="#basket" id="mobileCart" class="primary big">장바구니 보기</a>
+<dialog id="dialog"></dialog><div id="notice" role="status"></div>
+<script src="common.js"></script><script src="kiosk.js"></script></body></html>
