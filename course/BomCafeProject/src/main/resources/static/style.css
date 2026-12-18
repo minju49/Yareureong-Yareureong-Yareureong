@@ -17,7 +17,7 @@ nav button.active,.primary{background:var(--brown);color:white;border-color:var(
 .products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 15px;align-items:start}
 .product{overflow:hidden;text-align:left;border-radius:17px;background:white;box-shadow:0 2px 4px #54321208;position:relative;border:1px solid var(--line);padding-bottom:14px}
 .product:not(:disabled):hover{border-color:#ad7a56;filter:none;box-shadow:0 4px 13px #613a2215}
-.product img{width:100%;aspect-ratio:1.36;object-fit:cover;display:block}.product b,.product span{display:block;margin:0 14px}.product span{font-size:clamp(16px,1.32vw,21px);line-height:1.36;margin-top:13px;word-break:keep-all}.product b{color:var(--accent);font-size:1rem;margin-top:4px;font-variant-numeric:tabular-nums}
+.product img{width:100%;aspect-ratio:1.30;object-fit:cover;object-position:center 40%;display:block}.product b,.product span{display:block;margin:0 14px}.product span{font-size:clamp(16px,1.32vw,21px);line-height:1.36;margin-top:13px;word-break:keep-all}.product b{color:var(--accent);font-size:1rem;margin-top:4px;font-variant-numeric:tabular-nums}
 .product:disabled{opacity:1;background:#f3eee8}.product:disabled img{opacity:.53;filter:grayscale(.58)}.product em{position:absolute;top:12px;right:10px;background:#55362d;color:white;padding:5px 11px;border-radius:6px}
 .basket{position:sticky;top:18px;background:white;align-self:start;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;max-height:calc(100vh - 40px);min-height:min(640px,calc(100vh - 150px));box-shadow:0 6px 18px #35211806}
 .basket .head{padding-bottom:18px;border-bottom:2px solid var(--roast)}#itemCount{color:var(--accent);font-size:21px}.plain,.muted,small,.filters p{color:var(--muted);font-size:15px;font-weight:500}
@@ -35,7 +35,7 @@ fieldset{border:0;min-width:0;margin:20px 0}legend,form>label{font-size:16px;dis
 #notice{position:fixed;bottom:36px;left:50%;transform:translateX(-50%);padding:13px 26px;background:#352118f5;color:white;border-radius:13px;box-shadow:0 5px 20px #28180e26;max-width:90vw;visibility:hidden;pointer-events:none;z-index:5}#notice.visible{visibility:visible}
 #mobileCart{display:none}.admin .bar{max-width:1320px}
 .login{display:grid;grid-template-columns:1.05fr 1fr;max-width:980px;width:91%;margin:clamp(50px,10vh,125px) auto;background:white;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 12px 42px #4225130b}
-.photo{background:linear-gradient(0deg,#1b1009a3,transparent 52%),url(cafe.webp) center/cover;display:flex;align-items:flex-end;padding:42px;color:#fff6e6;font-size:33px;font-weight:800}
+.photo{background:linear-gradient(0deg,#1b1009a3,transparent 52%),url(cafe.webp) 10% center/cover;display:flex;align-items:flex-end;padding:42px;color:#fff6e6;font-size:33px;font-weight:800}
 .login form{padding:58px 52px}.login h1{margin-bottom:32px}.login input{margin-bottom:20px}.error:not(:empty){margin-bottom:14px}.login button{margin-top:10px}
 .workspace{max-width:1230px;width:91%;margin:34px auto}.workspace .head{border-bottom:1px solid var(--line)}.adminNav{gap:36px}.adminNav button{font-size:26px;font-weight:700;color:#907e6a;padding:8px 0 18px;border-bottom:3px solid transparent}.adminNav .active{border-color:var(--brown);color:var(--brown)}
 .filters{margin:24px 0}.filters .tabs{background:#ece6dc}.filters .on{background:white;box-shadow:0 2px 3px #532c1110}.filters .tabs button{padding:8px 20px;font-size:16px}

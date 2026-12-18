@@ -151,7 +151,7 @@ public class OrderService {
     /** UC-04 최근 주문. */
     public List<Header> recent() { return jdbc.query(HEAD+"ORDER BY order_id DESC LIMIT 100",HEADER); }
 
-    /** UC-04 현재 메뉴 가격이 아니라 접수 당시 단가를 읽는다. */
+    /** UC-04 접수 당시 저장한 단가를 읽는다. */
     public Map<String,Object> detail(long id) {
         var headers=jdbc.query(HEAD+"WHERE order_id=?",HEADER,id);
         if (headers.isEmpty()) throw new ResponseStatusException(NOT_FOUND,"해당 주문번호가 없습니다.");
