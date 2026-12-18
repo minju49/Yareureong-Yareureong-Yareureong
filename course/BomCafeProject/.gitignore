@@ -1,0 +1,10 @@
+/target/
+/runtime/
+/data/
+/logs/
+/test-libs/
+/bomcafe.jar
+/.idea/
+*.log
+.env
+*.local.*
